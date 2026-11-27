@@ -1,0 +1,347 @@
+{
+  "success": true,
+  "run_id": "20261127T102253_3268eae0",
+  "timestamp": "2026-11-27T10:22:59.156505+00:00",
+  "screeningType": "all",
+  "module": "Acute Lymphoblastic Leukemia (ALL) screening",
+  "filename": "Im003_1.jpg",
+  "original_dimensions": {
+    "width": 1712,
+    "height": 1368
+  },
+  "file_size_bytes": 551615,
+  "message": "The AI flagged 8 of 10 cells as suspected lymphoblasts. Confidence is the highest blast probability among flagged cells (98.17%).",
+  "analysis_type": "ai_screening",
+  "prediction": "lymphoblast",
+  "prediction_label": "Suspected lymphoblasts (ALL) - 8 of 10 cells flagged",
+  "confidence": 98.17,
+  "candidate_count": 10,
+  "polarity": "inverted",
+  "method": "Member 2 computer-vision pipeline: resize, grayscale, Gaussian blur, CLAHE, Otsu segmentation, contour detection and shape filtering.",
+  "candidates": [
+    {
+      "x": 52,
+      "y": 424,
+      "w": 30,
+      "h": 42,
+      "area": 895.0,
+      "aspect_ratio": 1.4,
+      "circularity": 0.8000072902970359,
+      "id": 1,
+      "box_original": [
+        174,
+        1133,
+        100,
+        112
+      ]
+    },
+    {
+      "x": 193,
+      "y": 320,
+      "w": 34,
+      "h": 39,
+      "area": 905.5,
+      "aspect_ratio": 1.1470588235294117,
+      "circularity": 0.8509128664894068,
+      "id": 2,
+      "box_original": [
+        645,
+        855,
+        114,
+        104
+      ]
+    },
+    {
+      "x": 111,
+      "y": 299,
+      "w": 61,
+      "h": 62,
+      "area": 2068.5,
+      "aspect_ratio": 1.0163934426229508,
+      "circularity": 0.5070810717432818,
+      "id": 3,
+      "box_original": [
+        371,
+        799,
+        204,
+        166
+      ]
+    },
+    {
+      "x": 85,
+      "y": 226,
+      "w": 39,
+      "h": 54,
+      "area": 1387.0,
+      "aspect_ratio": 1.3846153846153846,
+      "circularity": 0.6877367849699609,
+      "id": 4,
+      "box_original": [
+        284,
+        604,
+        130,
+        144
+      ]
+    },
+    {
+      "x": 190,
+      "y": 201,
+      "w": 32,
+      "h": 41,
+      "area": 924.0,
+      "aspect_ratio": 1.28125,
+      "circularity": 0.8424964255733128,
+      "id": 5,
+      "box_original": [
+        635,
+        537,
+        107,
+        110
+      ]
+    },
+    {
+      "x": 254,
+      "y": 194,
+      "w": 68,
+      "h": 90,
+      "area": 3453.0,
+      "aspect_ratio": 1.3235294117647058,
+      "circularity": 0.4591328670253019,
+      "id": 6,
+      "box_original": [
+        849,
+        518,
+        227,
+        240
+      ]
+    },
+    {
+      "x": 331,
+      "y": 178,
+      "w": 31,
+      "h": 47,
+      "area": 970.0,
+      "aspect_ratio": 1.5161290322580645,
+      "circularity": 0.7280033783864401,
+      "id": 7,
+      "box_original": [
+        1107,
+        476,
+        104,
+        126
+      ]
+    },
+    {
+      "x": 483,
+      "y": 170,
+      "w": 29,
+      "h": 66,
+      "area": 1211.5,
+      "aspect_ratio": 2.2758620689655173,
+      "circularity": 0.5628209673942733,
+      "id": 8,
+      "box_original": [
+        1615,
+        454,
+        97,
+        176
+      ]
+    },
+    {
+      "x": 225,
+      "y": 158,
+      "w": 29,
+      "h": 45,
+      "area": 922.0,
+      "aspect_ratio": 1.5517241379310345,
+      "circularity": 0.797026516293039,
+      "id": 9,
+      "box_original": [
+        752,
+        422,
+        97,
+        120
+      ]
+    },
+    {
+      "x": 26,
+      "y": 100,
+      "w": 72,
+      "h": 71,
+      "area": 3178.5,
+      "aspect_ratio": 1.0140845070422535,
+      "circularity": 0.43792290315116805,
+      "id": 10,
+      "box_original": [
+        87,
+        267,
+        241,
+        190
+      ]
+    }
+  ],
+  "artifacts": {
+    "annotated": "results/integrated_runs/20261127T102253_3268eae0/annotated.png",
+    "mask": "results/integrated_runs/20261127T102253_3268eae0/segmentation_mask.png",
+    "enhanced": "results/integrated_runs/20261127T102253_3268eae0/contrast_enhanced.png"
+  },
+  "ai_result": {
+    "disease": "all",
+    "input_mode": "field_of_cells",
+    "prediction": "lymphoblast",
+    "prediction_label": "Suspected lymphoblasts (ALL) - 8 of 10 cells flagged",
+    "confidence": 98.17,
+    "statement": "The AI flagged 8 of 10 cells as suspected lymphoblasts. Confidence is the highest blast probability among flagged cells (98.17%).",
+    "probabilities": {},
+    "cells": [
+      {
+        "id": 1,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 66.17,
+        "probability_positive": 0.6617,
+        "box_original": [
+          152,
+          1117,
+          145,
+          145
+        ]
+      },
+      {
+        "id": 2,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 58.85,
+        "probability_positive": 0.4115,
+        "box_original": [
+          628,
+          833,
+          148,
+          148
+        ]
+      },
+      {
+        "id": 3,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 93.84,
+        "probability_positive": 0.9384,
+        "box_original": [
+          341,
+          750,
+          265,
+          265
+        ]
+      },
+      {
+        "id": 4,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 54.74,
+        "probability_positive": 0.5474,
+        "box_original": [
+          256,
+          583,
+          187,
+          187
+        ]
+      },
+      {
+        "id": 5,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 66.76,
+        "probability_positive": 0.6676,
+        "box_original": [
+          617,
+          521,
+          143,
+          143
+        ]
+      },
+      {
+        "id": 6,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 98.17,
+        "probability_positive": 0.9817,
+        "box_original": [
+          806,
+          482,
+          312,
+          312
+        ]
+      },
+      {
+        "id": 7,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 65.7,
+        "probability_positive": 0.657,
+        "box_original": [
+          1078,
+          458,
+          163,
+          163
+        ]
+      },
+      {
+        "id": 8,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 61.8,
+        "probability_positive": 0.382,
+        "box_original": [
+          1484,
+          428,
+          228,
+          228
+        ]
+      },
+      {
+        "id": 9,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 57.69,
+        "probability_positive": 0.5769,
+        "box_original": [
+          722,
+          404,
+          156,
+          156
+        ]
+      },
+      {
+        "id": 10,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 97.01,
+        "probability_positive": 0.9701,
+        "box_original": [
+          51,
+          206,
+          313,
+          313
+        ]
+      }
+    ],
+    "cells_analysed": 10,
+    "cells_flagged": 8,
+    "parasitemia_percent": null,
+    "models": {
+      "detector": "Member 2 OpenCV candidate boxes",
+      "classifier": "EfficientNetB0 (models/all_idb_leukemia_best.keras)"
+    },
+    "timing": {
+      "ai_seconds": 5.499,
+      "classifier_ms": 3033.3
+    },
+    "artifacts": {
+      "annotated": "results/integrated_runs/20261127T102253_3268eae0/ai_all/annotated_ai.png"
+    },
+    "disclaimer": "SmartCell ALL screening is an experimental research prototype. It is NOT a clinical diagnostic device. Final haematological diagnosis requires pathologist microscopy and flow cytometry."
+  },
+  "ai_error": null,
+  "processing_time": {
+    "opencv_seconds": 0.194,
+    "ai_seconds": 5.687,
+    "total_seconds": 5.888
+  },
+  "deep_learning_status": "AI screening completed with EfficientNetB0 (models/all_idb_leukemia_best.keras).",
+  "available_models": {
+    "malaria_cnn": "models\\malaria_cnn_finetuned_raw_best.keras",
+    "malaria_yolo": "results\\yolo_malaria_run\\weights\\best.pt",
+    "all_classifier": "models\\all_idb_leukemia_best.keras"
+  },
+  "medical_notice": "SmartCell ALL screening is an experimental research prototype. It is NOT a clinical diagnostic device. Final haematological diagnosis requires pathologist microscopy and flow cytometry. Academic research prototype only. AI screening output is not a diagnosis and must not guide treatment."
+}

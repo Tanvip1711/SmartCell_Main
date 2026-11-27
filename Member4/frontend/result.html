@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Screening Result | SmartCELL</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="/">Smart<span>CELL</span></a>
+
+    <nav>
+      <a href="/">Home</a>
+      <a href="/upload">New Sample</a>
+    </nav>
+  </header>
+
+  <main class="upload-page result-page">
+
+    <p class="eyebrow">SCREENING WORKSPACE · ANALYSIS REPORT</p>
+
+    <h1 id="resultTitle">Preparing your report…</h1>
+
+    <p id="resultModule" class="page-description"></p>
+
+    <!-- AI RESULTS -->
+    <section class="upload-card ai-result" id="aiResultCard" hidden>
+
+      <h2>AI screening result</h2>
+
+      <p id="aiHeadline" class="ai-headline"></p>
+
+      <div class="metric-grid">
+
+        <div class="metric">
+          <span>Confidence</span>
+          <strong id="aiConfidence">—</strong>
+        </div>
+
+        <div class="metric">
+          <span>Cells analysed</span>
+          <strong id="aiCells">—</strong>
+        </div>
+
+        <div class="metric">
+          <span>Cells flagged</span>
+          <strong id="aiFlagged">—</strong>
+        </div>
+
+        <div class="metric">
+          <span id="aiExtraLabel">Parasitemia (est.)</span>
+          <strong id="aiExtra">—</strong>
+        </div>
+
+      </div>
+
+      <p class="method-note" id="aiModels"></p>
+
+      <ol class="pipeline-steps" id="pipelineSteps"></ol>
+
+    </section>
+
+
+    <!-- RESULT DETAILS -->
+    <div class="result-grid">
+
+      <section class="upload-card result-summary">
+
+        <h2>Sample summary</h2>
+
+        <p id="resultFilename" class="result-file"></p>
+
+        <div class="metric-grid">
+
+          <div class="metric">
+            <span>Candidate regions</span>
+            <strong id="candidateCount">—</strong>
+          </div>
+
+          <div class="metric">
+            <span>Image dimensions</span>
+            <strong id="imageDimensions">—</strong>
+          </div>
+
+          <div class="metric">
+            <span>Mask polarity</span>
+            <strong id="maskPolarity">—</strong>
+          </div>
+
+          <div class="metric">
+            <span>AI classification</span>
+            <strong id="aiClassification">Not generated</strong>
+          </div>
+
+        </div>
+
+        <p id="resultMessage" class="form-message"></p>
+
+        <div class="ai-notice">
+          <strong>Model status</strong>
+          <p id="deepLearningStatus"></p>
+        </div>
+
+        <p class="method-note" id="methodDescription"></p>
+
+      </section>
+
+
+      <!-- OPENCV IMAGE -->
+      <section class="upload-card image-result-card">
+
+        <h2>Detected candidate regions</h2>
+
+        <img
+          id="annotatedImage"
+          class="annotated-image"
+          alt="Image with candidate regions highlighted"
+        >
+
+        <p class="file-note">
+          Green rectangles indicate candidate regions from classical
+          image processing. They are not disease labels.
+        </p>
+
+      </section>
+
+
+      <!-- AI IMAGE -->
+      <section
+        class="upload-card image-result-card"
+        id="aiImageCard"
+        hidden
+      >
+
+        <h2>AI-annotated cells</h2>
+
+        <img
+          id="aiAnnotatedImage"
+          class="annotated-image"
+          alt="Image with AI cell classifications"
+        >
+
+        <p class="file-note">
+          Boxes show the cells analysed by the AI model and the label
+          it assigned. These are screening flags, not a diagnosis.
+        </p>
+
+      </section>
+
+    </div>
+
+
+    <!-- CANDIDATE TABLE -->
+    <section class="upload-card candidate-section">
+
+      <h2>Candidate measurements</h2>
+
+      <div class="table-wrap">
+
+        <table class="candidate-table">
+
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Area</th>
+              <th>Width</th>
+              <th>Height</th>
+              <th>Aspect ratio</th>
+              <th>Circularity</th>
+            </tr>
+          </thead>
+
+          <tbody id="candidateRows">
+            <tr>
+              <td colspan="6">No candidate data.</td>
+            </tr>
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+
+    <!-- DOWNLOADABLE REPORT -->
+    <section class="upload-card report-download-card">
+
+      <h2>Download your analysis report</h2>
+
+      <p class="page-description">
+        Your analysis report contains the uploaded sample information,
+        AI screening result, confidence, detected candidate count,
+        processing details and research disclaimer.
+      </p>
+
+      <a
+        id="downloadReport"
+        href="#"
+        class="primary-button"
+        hidden
+      >
+        Download Analysis Report (PDF) ↓
+      </a>
+
+      <p id="reportMessage" class="file-note" role="status"></p>
+
+    </section>
+
+
+    <!-- DISCLAIMER -->
+    <div class="disclaimer result-disclaimer">
+
+      <strong>Important medical disclaimer</strong>
+
+      <p>
+        SmartCELL is an academic research prototype, not a diagnostic
+        device. AI screening flags and candidate detection are not a
+        malaria or leukemia diagnosis. Do not use these results for
+        diagnosis or treatment decisions.
+      </p>
+
+      <p id="disclaimerDetail"></p>
+
+    </div>
+
+
+    <a href="/upload" class="primary-button">
+      Analyze another sample →
+    </a>
+
+  </main>
+
+
+  <footer>
+    <a class="logo" href="/">Smart<span>CELL</span></a>
+    <p>AI-assisted blood cell screening research prototype</p>
+  </footer>
+
+  <script src="/static/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1251 @@
+{
+  "success": true,
+  "run_id": "20261127T091957_b4291ee2",
+  "timestamp": "2026-11-27T09:19:58.116783+00:00",
+  "screeningType": "all",
+  "module": "Acute Lymphoblastic Leukemia (ALL) screening",
+  "filename": "Screenshot_2026-09-07_154103.png",
+  "original_dimensions": {
+    "width": 808,
+    "height": 658
+  },
+  "file_size_bytes": 48459,
+  "message": "The AI did not flag any of 40 cells as lymphoblasts. Confidence is the mean normal-lymphocyte probability (90.01%).",
+  "analysis_type": "ai_screening",
+  "prediction": "normal",
+  "prediction_label": "No lymphoblasts flagged - 40 cells analysed",
+  "confidence": 90.01,
+  "candidate_count": 44,
+  "polarity": "normal",
+  "method": "Member 2 computer-vision pipeline: resize, grayscale, Gaussian blur, CLAHE, Otsu segmentation, contour detection and shape filtering.",
+  "candidates": [
+    {
+      "x": 57,
+      "y": 474,
+      "w": 9,
+      "h": 20,
+      "area": 136.5,
+      "aspect_ratio": 2.2222222222222223,
+      "circularity": 0.6888905362164678,
+      "id": 1,
+      "box_original": [
+        90,
+        609,
+        14,
+        26
+      ]
+    },
+    {
+      "x": 81,
+      "y": 461,
+      "w": 37,
+      "h": 10,
+      "area": 183.5,
+      "aspect_ratio": 3.7,
+      "circularity": 0.1995489355570663,
+      "id": 2,
+      "box_original": [
+        128,
+        592,
+        58,
+        13
+      ]
+    },
+    {
+      "x": 178,
+      "y": 442,
+      "w": 18,
+      "h": 10,
+      "area": 119.5,
+      "aspect_ratio": 1.8,
+      "circularity": 0.5141867574751396,
+      "id": 3,
+      "box_original": [
+        281,
+        568,
+        28,
+        13
+      ]
+    },
+    {
+      "x": 203,
+      "y": 440,
+      "w": 36,
+      "h": 12,
+      "area": 232.5,
+      "aspect_ratio": 3.0,
+      "circularity": 0.2863421133503049,
+      "id": 4,
+      "box_original": [
+        320,
+        565,
+        57,
+        15
+      ]
+    },
+    {
+      "x": 136,
+      "y": 440,
+      "w": 36,
+      "h": 12,
+      "area": 242.0,
+      "aspect_ratio": 3.0,
+      "circularity": 0.29661540699752614,
+      "id": 5,
+      "box_original": [
+        215,
+        565,
+        57,
+        15
+      ]
+    },
+    {
+      "x": 81,
+      "y": 440,
+      "w": 36,
+      "h": 14,
+      "area": 201.5,
+      "aspect_ratio": 2.5714285714285716,
+      "circularity": 0.13932629247749334,
+      "id": 6,
+      "box_original": [
+        128,
+        565,
+        57,
+        18
+      ]
+    },
+    {
+      "x": 130,
+      "y": 387,
+      "w": 36,
+      "h": 10,
+      "area": 168.5,
+      "aspect_ratio": 3.6,
+      "circularity": 0.15337434149701815,
+      "id": 7,
+      "box_original": [
+        205,
+        497,
+        57,
+        13
+      ]
+    },
+    {
+      "x": 313,
+      "y": 367,
+      "w": 18,
+      "h": 11,
+      "area": 108.0,
+      "aspect_ratio": 1.6363636363636365,
+      "circularity": 0.3334310337650253,
+      "id": 8,
+      "box_original": [
+        494,
+        472,
+        28,
+        14
+      ]
+    },
+    {
+      "x": 282,
+      "y": 367,
+      "w": 24,
+      "h": 14,
+      "area": 151.0,
+      "aspect_ratio": 1.7142857142857142,
+      "circularity": 0.26193775318068935,
+      "id": 9,
+      "box_original": [
+        445,
+        472,
+        38,
+        18
+      ]
+    },
+    {
+      "x": 337,
+      "y": 366,
+      "w": 18,
+      "h": 12,
+      "area": 109.0,
+      "aspect_ratio": 1.5,
+      "circularity": 0.3830440062440371,
+      "id": 10,
+      "box_original": [
+        532,
+        470,
+        28,
+        15
+      ]
+    },
+    {
+      "x": 227,
+      "y": 366,
+      "w": 31,
+      "h": 12,
+      "area": 210.5,
+      "aspect_ratio": 2.5833333333333335,
+      "circularity": 0.29820152802917366,
+      "id": 11,
+      "box_original": [
+        358,
+        470,
+        49,
+        15
+      ]
+    },
+    {
+      "x": 185,
+      "y": 366,
+      "w": 35,
+      "h": 12,
+      "area": 226.5,
+      "aspect_ratio": 2.9166666666666665,
+      "circularity": 0.24696236728227436,
+      "id": 12,
+      "box_original": [
+        292,
+        470,
+        55,
+        15
+      ]
+    },
+    {
+      "x": 129,
+      "y": 366,
+      "w": 37,
+      "h": 15,
+      "area": 206.0,
+      "aspect_ratio": 2.466666666666667,
+      "circularity": 0.1394957346218001,
+      "id": 13,
+      "box_original": [
+        204,
+        470,
+        58,
+        19
+      ]
+    },
+    {
+      "x": 172,
+      "y": 330,
+      "w": 19,
+      "h": 14,
+      "area": 126.0,
+      "aspect_ratio": 1.3571428571428572,
+      "circularity": 0.39322141685713785,
+      "id": 14,
+      "box_original": [
+        271,
+        424,
+        30,
+        18
+      ]
+    },
+    {
+      "x": 81,
+      "y": 293,
+      "w": 23,
+      "h": 14,
+      "area": 105.0,
+      "aspect_ratio": 1.6428571428571428,
+      "circularity": 0.16744458482232455,
+      "id": 15,
+      "box_original": [
+        128,
+        377,
+        36,
+        18
+      ]
+    },
+    {
+      "x": 153,
+      "y": 274,
+      "w": 26,
+      "h": 15,
+      "area": 194.0,
+      "aspect_ratio": 1.7333333333333334,
+      "circularity": 0.3977979797606675,
+      "id": 16,
+      "box_original": [
+        241,
+        352,
+        41,
+        19
+      ]
+    },
+    {
+      "x": 118,
+      "y": 274,
+      "w": 24,
+      "h": 12,
+      "area": 123.5,
+      "aspect_ratio": 2.0,
+      "circularity": 0.2626409332197146,
+      "id": 17,
+      "box_original": [
+        186,
+        352,
+        38,
+        15
+      ]
+    },
+    {
+      "x": 81,
+      "y": 274,
+      "w": 30,
+      "h": 12,
+      "area": 163.0,
+      "aspect_ratio": 2.5,
+      "circularity": 0.22187174917850017,
+      "id": 18,
+      "box_original": [
+        128,
+        352,
+        47,
+        15
+      ]
+    },
+    {
+      "x": 233,
+      "y": 256,
+      "w": 37,
+      "h": 11,
+      "area": 233.0,
+      "aspect_ratio": 3.3636363636363638,
+      "circularity": 0.29031531207598626,
+      "id": 19,
+      "box_original": [
+        368,
+        329,
+        58,
+        14
+      ]
+    },
+    {
+      "x": 173,
+      "y": 255,
+      "w": 36,
+      "h": 12,
+      "area": 234.0,
+      "aspect_ratio": 3.0,
+      "circularity": 0.25171485616983824,
+      "id": 20,
+      "box_original": [
+        273,
+        328,
+        57,
+        15
+      ]
+    },
+    {
+      "x": 124,
+      "y": 255,
+      "w": 36,
+      "h": 12,
+      "area": 221.0,
+      "aspect_ratio": 3.0,
+      "circularity": 0.3226942442329262,
+      "id": 21,
+      "box_original": [
+        196,
+        328,
+        57,
+        15
+      ]
+    },
+    {
+      "x": 81,
+      "y": 255,
+      "w": 36,
+      "h": 14,
+      "area": 204.5,
+      "aspect_ratio": 2.5714285714285716,
+      "circularity": 0.1521008711375141,
+      "id": 22,
+      "box_original": [
+        128,
+        328,
+        57,
+        18
+      ]
+    },
+    {
+      "x": 178,
+      "y": 219,
+      "w": 17,
+      "h": 15,
+      "area": 135.5,
+      "aspect_ratio": 1.1333333333333333,
+      "circularity": 0.3769120085830711,
+      "id": 23,
+      "box_original": [
+        281,
+        281,
+        27,
+        19
+      ]
+    },
+    {
+      "x": 142,
+      "y": 219,
+      "w": 24,
+      "h": 11,
+      "area": 125.5,
+      "aspect_ratio": 2.1818181818181817,
+      "circularity": 0.3406466873493233,
+      "id": 24,
+      "box_original": [
+        224,
+        281,
+        38,
+        14
+      ]
+    },
+    {
+      "x": 106,
+      "y": 219,
+      "w": 29,
+      "h": 11,
+      "area": 154.0,
+      "aspect_ratio": 2.6363636363636362,
+      "circularity": 0.19643879345792495,
+      "id": 25,
+      "box_original": [
+        167,
+        281,
+        46,
+        14
+      ]
+    },
+    {
+      "x": 81,
+      "y": 181,
+      "w": 23,
+      "h": 14,
+      "area": 104.0,
+      "aspect_ratio": 1.6428571428571428,
+      "circularity": 0.15982792517614086,
+      "id": 26,
+      "box_original": [
+        128,
+        233,
+        36,
+        18
+      ]
+    },
+    {
+      "x": 173,
+      "y": 163,
+      "w": 42,
+      "h": 12,
+      "area": 267.5,
+      "aspect_ratio": 3.5,
+      "circularity": 0.19197467075718047,
+      "id": 27,
+      "box_original": [
+        273,
+        209,
+        66,
+        15
+      ]
+    },
+    {
+      "x": 124,
+      "y": 163,
+      "w": 36,
+      "h": 12,
+      "area": 226.5,
+      "aspect_ratio": 3.0,
+      "circularity": 0.3175865211812596,
+      "id": 28,
+      "box_original": [
+        196,
+        209,
+        57,
+        15
+      ]
+    },
+    {
+      "x": 81,
+      "y": 163,
+      "w": 36,
+      "h": 14,
+      "area": 202.5,
+      "aspect_ratio": 2.5714285714285716,
+      "circularity": 0.14001773809772905,
+      "id": 29,
+      "box_original": [
+        128,
+        209,
+        57,
+        18
+      ]
+    },
+    {
+      "x": 118,
+      "y": 145,
+      "w": 24,
+      "h": 11,
+      "area": 123.0,
+      "aspect_ratio": 2.1818181818181817,
+      "circularity": 0.2998322273598785,
+      "id": 30,
+      "box_original": [
+        186,
+        186,
+        38,
+        14
+      ]
+    },
+    {
+      "x": 81,
+      "y": 145,
+      "w": 30,
+      "h": 12,
+      "area": 165.0,
+      "aspect_ratio": 2.5,
+      "circularity": 0.2366796214025737,
+      "id": 31,
+      "box_original": [
+        128,
+        186,
+        47,
+        15
+      ]
+    },
+    {
+      "x": 166,
+      "y": 127,
+      "w": 37,
+      "h": 11,
+      "area": 248.5,
+      "aspect_ratio": 3.3636363636363638,
+      "circularity": 0.38516743286204863,
+      "id": 32,
+      "box_original": [
+        262,
+        163,
+        58,
+        14
+      ]
+    },
+    {
+      "x": 227,
+      "y": 126,
+      "w": 49,
+      "h": 12,
+      "area": 324.0,
+      "aspect_ratio": 4.083333333333333,
+      "circularity": 0.19131541754911485,
+      "id": 33,
+      "box_original": [
+        358,
+        162,
+        77,
+        15
+      ]
+    },
+    {
+      "x": 124,
+      "y": 126,
+      "w": 36,
+      "h": 12,
+      "area": 225.0,
+      "aspect_ratio": 3.0,
+      "circularity": 0.2939020378813781,
+      "id": 34,
+      "box_original": [
+        196,
+        162,
+        57,
+        15
+      ]
+    },
+    {
+      "x": 81,
+      "y": 126,
+      "w": 36,
+      "h": 14,
+      "area": 203.0,
+      "aspect_ratio": 2.5714285714285716,
+      "circularity": 0.14775262739725534,
+      "id": 35,
+      "box_original": [
+        128,
+        162,
+        57,
+        18
+      ]
+    },
+    {
+      "x": 166,
+      "y": 108,
+      "w": 19,
+      "h": 14,
+      "area": 132.0,
+      "aspect_ratio": 1.3571428571428572,
+      "circularity": 0.4183200222567314,
+      "id": 36,
+      "box_original": [
+        262,
+        139,
+        30,
+        18
+      ]
+    },
+    {
+      "x": 80,
+      "y": 71,
+      "w": 31,
+      "h": 14,
+      "area": 200.5,
+      "aspect_ratio": 2.2142857142857144,
+      "circularity": 0.23743622488174865,
+      "id": 37,
+      "box_original": [
+        126,
+        91,
+        49,
+        18
+      ]
+    },
+    {
+      "x": 118,
+      "y": 53,
+      "w": 35,
+      "h": 11,
+      "area": 230.0,
+      "aspect_ratio": 3.1818181818181817,
+      "circularity": 0.29053467782360476,
+      "id": 38,
+      "box_original": [
+        186,
+        68,
+        55,
+        14
+      ]
+    },
+    {
+      "x": 82,
+      "y": 53,
+      "w": 23,
+      "h": 11,
+      "area": 131.0,
+      "aspect_ratio": 2.090909090909091,
+      "circularity": 0.2630199988367277,
+      "id": 39,
+      "box_original": [
+        129,
+        68,
+        36,
+        14
+      ]
+    },
+    {
+      "x": 56,
+      "y": 53,
+      "w": 24,
+      "h": 11,
+      "area": 110.0,
+      "aspect_ratio": 2.1818181818181817,
+      "circularity": 0.17678222672390434,
+      "id": 40,
+      "box_original": [
+        88,
+        68,
+        38,
+        14
+      ]
+    },
+    {
+      "x": 93,
+      "y": 36,
+      "w": 28,
+      "h": 11,
+      "area": 145.0,
+      "aspect_ratio": 2.5454545454545454,
+      "circularity": 0.32003104339606003,
+      "id": 41,
+      "box_original": [
+        147,
+        46,
+        44,
+        14
+      ]
+    },
+    {
+      "x": 33,
+      "y": 36,
+      "w": 24,
+      "h": 9,
+      "area": 105.5,
+      "aspect_ratio": 2.6666666666666665,
+      "circularity": 0.2934628553912473,
+      "id": 42,
+      "box_original": [
+        52,
+        46,
+        38,
+        12
+      ]
+    },
+    {
+      "x": 78,
+      "y": 32,
+      "w": 12,
+      "h": 14,
+      "area": 124.0,
+      "aspect_ratio": 1.1666666666666667,
+      "circularity": 0.8774017035795596,
+      "id": 43,
+      "box_original": [
+        123,
+        41,
+        19,
+        18
+      ]
+    },
+    {
+      "x": 25,
+      "y": 7,
+      "w": 35,
+      "h": 14,
+      "area": 354.0,
+      "aspect_ratio": 2.5,
+      "circularity": 0.5056113404588467,
+      "id": 44,
+      "box_original": [
+        39,
+        9,
+        55,
+        18
+      ]
+    }
+  ],
+  "artifacts": {
+    "annotated": "results/integrated_runs/20261127T091957_b4291ee2/annotated.png",
+    "mask": "results/integrated_runs/20261127T091957_b4291ee2/segmentation_mask.png",
+    "enhanced": "results/integrated_runs/20261127T091957_b4291ee2/contrast_enhanced.png"
+  },
+  "ai_result": {
+    "disease": "all",
+    "input_mode": "field_of_cells",
+    "prediction": "normal",
+    "prediction_label": "No lymphoblasts flagged - 40 cells analysed",
+    "confidence": 90.01,
+    "statement": "The AI did not flag any of 40 cells as lymphoblasts. Confidence is the mean normal-lymphocyte probability (90.01%).",
+    "probabilities": {},
+    "cells": [
+      {
+        "id": 1,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 82.66,
+        "probability_positive": 0.1734,
+        "box_original": [
+          65,
+          590,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 2,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 93.39,
+        "probability_positive": 0.0661,
+        "box_original": [
+          120,
+          561,
+          75,
+          75
+        ]
+      },
+      {
+        "id": 3,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 93.87,
+        "probability_positive": 0.0613,
+        "box_original": [
+          263,
+          542,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 4,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 94.23,
+        "probability_positive": 0.0577,
+        "box_original": [
+          311,
+          535,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 5,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.31,
+        "probability_positive": 0.0769,
+        "box_original": [
+          206,
+          535,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 6,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.84,
+        "probability_positive": 0.0716,
+        "box_original": [
+          119,
+          537,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 7,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 94.75,
+        "probability_positive": 0.0525,
+        "box_original": [
+          196,
+          466,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 8,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 93.94,
+        "probability_positive": 0.0606,
+        "box_original": [
+          476,
+          447,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 9,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.78,
+        "probability_positive": 0.0722,
+        "box_original": [
+          432,
+          449,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 10,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 93.17,
+        "probability_positive": 0.0683,
+        "box_original": [
+          514,
+          445,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 11,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 93.48,
+        "probability_positive": 0.0652,
+        "box_original": [
+          350,
+          445,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 12,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 91.66,
+        "probability_positive": 0.0834,
+        "box_original": [
+          284,
+          442,
+          71,
+          71
+        ]
+      },
+      {
+        "id": 13,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 94.51,
+        "probability_positive": 0.0549,
+        "box_original": [
+          196,
+          442,
+          75,
+          75
+        ]
+      },
+      {
+        "id": 14,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 97.58,
+        "probability_positive": 0.0242,
+        "box_original": [
+          254,
+          401,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 15,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 85.91,
+        "probability_positive": 0.1409,
+        "box_original": [
+          114,
+          354,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 16,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 79.16,
+        "probability_positive": 0.2084,
+        "box_original": [
+          229,
+          329,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 17,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 83.05,
+        "probability_positive": 0.1695,
+        "box_original": [
+          173,
+          327,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 18,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 90.29,
+        "probability_positive": 0.0971,
+        "box_original": [
+          119,
+          327,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 19,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.68,
+        "probability_positive": 0.0732,
+        "box_original": [
+          360,
+          299,
+          75,
+          75
+        ]
+      },
+      {
+        "id": 20,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 96.06,
+        "probability_positive": 0.0394,
+        "box_original": [
+          264,
+          298,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 21,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 89.1,
+        "probability_positive": 0.109,
+        "box_original": [
+          187,
+          298,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 22,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 94.75,
+        "probability_positive": 0.0525,
+        "box_original": [
+          119,
+          300,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 23,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.64,
+        "probability_positive": 0.0736,
+        "box_original": [
+          262,
+          258,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 24,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 94.66,
+        "probability_positive": 0.0534,
+        "box_original": [
+          211,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 25,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 95.87,
+        "probability_positive": 0.0413,
+        "box_original": [
+          158,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 26,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 78.97,
+        "probability_positive": 0.2103,
+        "box_original": [
+          114,
+          210,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 27,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 85.39,
+        "probability_positive": 0.1461,
+        "box_original": [
+          264,
+          174,
+          85,
+          85
+        ]
+      },
+      {
+        "id": 28,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 73.22,
+        "probability_positive": 0.2678,
+        "box_original": [
+          187,
+          179,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 29,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 91.71,
+        "probability_positive": 0.0829,
+        "box_original": [
+          119,
+          181,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 30,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 90.94,
+        "probability_positive": 0.0906,
+        "box_original": [
+          173,
+          161,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 31,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.11,
+        "probability_positive": 0.0789,
+        "box_original": [
+          119,
+          161,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 32,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 87.68,
+        "probability_positive": 0.1232,
+        "box_original": [
+          254,
+          133,
+          75,
+          75
+        ]
+      },
+      {
+        "id": 33,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 88.95,
+        "probability_positive": 0.1105,
+        "box_original": [
+          346,
+          119,
+          100,
+          100
+        ]
+      },
+      {
+        "id": 34,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 71.62,
+        "probability_positive": 0.2838,
+        "box_original": [
+          187,
+          132,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 35,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 91.43,
+        "probability_positive": 0.0857,
+        "box_original": [
+          119,
+          134,
+          74,
+          74
+        ]
+      },
+      {
+        "id": 36,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 91.39,
+        "probability_positive": 0.0861,
+        "box_original": [
+          245,
+          116,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 37,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 95.75,
+        "probability_positive": 0.0425,
+        "box_original": [
+          118,
+          68,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 38,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 92.57,
+        "probability_positive": 0.0743,
+        "box_original": [
+          178,
+          40,
+          71,
+          71
+        ]
+      },
+      {
+        "id": 39,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 85.63,
+        "probability_positive": 0.1437,
+        "box_original": [
+          115,
+          43,
+          64,
+          64
+        ]
+      },
+      {
+        "id": 40,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 87.8,
+        "probability_positive": 0.122,
+        "box_original": [
+          75,
+          43,
+          64,
+          64
+        ]
+      }
+    ],
+    "cells_analysed": 40,
+    "cells_flagged": 0,
+    "parasitemia_percent": null,
+    "models": {
+      "detector": "Member 2 OpenCV candidate boxes",
+      "classifier": "EfficientNetB0 (models/all_idb_leukemia_best.keras)"
+    },
+    "timing": {
+      "ai_seconds": 1.043,
+      "classifier_ms": 1008.7
+    },
+    "artifacts": {
+      "annotated": "results/integrated_runs/20261127T091957_b4291ee2/ai_all/annotated_ai.png"
+    },
+    "disclaimer": "SmartCell ALL screening is an experimental research prototype. It is NOT a clinical diagnostic device. Final haematological diagnosis requires pathologist microscopy and flow cytometry."
+  },
+  "ai_error": null,
+  "processing_time": {
+    "opencv_seconds": 0.053,
+    "ai_seconds": 1.051,
+    "total_seconds": 1.104
+  },
+  "deep_learning_status": "AI screening completed with EfficientNetB0 (models/all_idb_leukemia_best.keras).",
+  "available_models": {
+    "malaria_cnn": "models\\malaria_cnn_finetuned_raw_best.keras",
+    "malaria_yolo": "results\\yolo_malaria_run\\weights\\best.pt",
+    "all_classifier": "models\\all_idb_leukemia_best.keras"
+  },
+  "medical_notice": "SmartCell ALL screening is an experimental research prototype. It is NOT a clinical diagnostic device. Final haematological diagnosis requires pathologist microscopy and flow cytometry. Academic research prototype only. AI screening output is not a diagnosis and must not guide treatment."
+}

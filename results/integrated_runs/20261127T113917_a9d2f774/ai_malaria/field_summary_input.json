@@ -1,0 +1,132 @@
+{
+  "disclaimer": "EXPERIMENTAL RESEARCH PROTOTYPE ONLY \u2014 NOT A CLINICALLY VALIDATED DIAGNOSTIC SYSTEM",
+  "input_mode": "single_cell",
+  "single_cell_result": {
+    "is_single_cell_mode": true,
+    "crop_id": "input_cell_0001",
+    "predicted_class": "Parasitized",
+    "confidence": 0.999173,
+    "confidence_percent": 99.92,
+    "parasitized_prob": 0.999173,
+    "uninfected_prob": 0.000827,
+    "raw_predicted_class": "Parasitized",
+    "raw_confidence": 0.999173,
+    "raw_parasitized_prob": 0.999173,
+    "masked_predicted_class": "Parasitized",
+    "masked_confidence": 0.999018,
+    "masked_parasitized_prob": 0.999018,
+    "threshold_used": 0.5,
+    "cnn_variant": "finetuned_raw",
+    "crop_mode": "raw"
+  },
+  "image_filename": "input.png",
+  "image_path": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\input.png",
+  "image_dimensions": {
+    "width": 142,
+    "height": 148
+  },
+  "hardware_execution": {
+    "stage1_device": "Bypassed (Single-Cell Mode \u2014 Direct Stage 2 CNN)",
+    "stage1_peak_vram_mb": 0.0,
+    "gpu_fallback_triggered": false,
+    "gpu_fallback_reason": null,
+    "stage2_device": "CPU (TensorFlow 2.21.0 native Windows)"
+  },
+  "models": {
+    "stage1_yolo_checkpoint": "Bypassed (Single-Cell Mode)",
+    "stage2_cnn_variant": "finetuned_raw",
+    "stage2_cnn_checkpoint": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\models\\malaria_cnn_finetuned_raw_best.keras",
+    "cnn_input_shape": [
+      224,
+      224,
+      3
+    ],
+    "cnn_internal_rescaling": "1.0 / 255.0",
+    "cnn_class_mapping": {
+      "0": "Uninfected",
+      "1": "Parasitized"
+    },
+    "primary_crop_preprocessing_mode": "raw"
+  },
+  "thresholds_and_parameters": {
+    "yolo_confidence_threshold": "N/A (Bypassed)",
+    "yolo_nms_iou_threshold": "N/A (Bypassed)",
+    "deduplication_iou_threshold": "N/A (Bypassed)",
+    "yolo_max_det": "N/A (Bypassed)",
+    "crop_padding_pixels": 0,
+    "min_box_size_pixels": "N/A (Bypassed)",
+    "cnn_parasitized_threshold": 0.5
+  },
+  "counts": {
+    "raw_yolo_detections": 0,
+    "valid_candidate_rbc_crops": 1,
+    "cnn_parasitized_rbc_count": 1,
+    "cnn_uninfected_rbc_count": 0,
+    "cnn_raw_crop_parasitized_count": 1,
+    "cnn_raw_crop_uninfected_count": 0,
+    "cnn_ellipse_masked_parasitized_count": 1,
+    "cnn_ellipse_masked_uninfected_count": 0,
+    "excluded_wbc_detections": 0,
+    "rejected_or_duplicate_boxes": 0
+  },
+  "confidence_statistics": {
+    "yolo_detection_confidence": {
+      "count": 0,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "cnn_overall_confidence": {
+      "count": 1,
+      "mean": 0.9992,
+      "median": 0.9992,
+      "min": 0.9992,
+      "max": 0.9992
+    },
+    "cnn_parasitized_confidence": {
+      "count": 1,
+      "mean": 0.9992,
+      "median": 0.9992,
+      "min": 0.9992,
+      "max": 0.9992
+    },
+    "cnn_uninfected_confidence": {
+      "count": 0,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "parasitemia_estimate": {
+    "applicable": false,
+    "note": "Whole-smear parasitemia is NOT calculated or displayed for a single-cell input. Only the individual cell's classification is reported.",
+    "primary_mode": "raw",
+    "estimated_parasitemia_percent": null,
+    "calculation_fraction": "N/A (Single-Cell Mode \u2014 whole-smear parasitemia not applicable)",
+    "raw_crop_parasitemia_percent": null,
+    "ellipse_masked_parasitemia_percent": null
+  },
+  "Domain_Mismatch_Analysis": {
+    "observation": "Single-cell mode classifies an already-cropped cell directly via Stage 2 CNN without Stage 1 YOLO localization.",
+    "raw_rectangular_crops_parasitized_flagged": 1,
+    "ellipse_masked_crops_parasitized_flagged": 1
+  },
+  "processing_time_seconds": {
+    "stage1_yolo_detection_and_cropping": 0.0,
+    "stage2_cnn_classification": 0.7762,
+    "total_pipeline_seconds": 0.7762
+  },
+  "output_files": {
+    "output_directory": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria",
+    "annotated_full_image": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\annotated_input.jpg",
+    "contact_sheet_image": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\contact_sheet_input.jpg",
+    "crops_directory": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\crops",
+    "cell_predictions_csv": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\cell_predictions_input.csv",
+    "rejected_and_excluded_json": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\rejected_and_excluded_input.json",
+    "field_summary_json": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\field_summary_input.json",
+    "field_summary_txt": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\field_summary_input.txt",
+    "pdf_report": "C:\\Users\\Tanvi\\Desktop\\SmartCell_Integrated (1)\\SmartCell_Integrated\\results\\integrated_runs\\20261127T113917_a9d2f774\\ai_malaria\\SmartCell_Report_input.pdf"
+  }
+}
