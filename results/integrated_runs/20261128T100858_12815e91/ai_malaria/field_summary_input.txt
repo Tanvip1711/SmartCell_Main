@@ -1,0 +1,36 @@
+==============================================================================
+SMARTCELL SINGLE-CELL AI CLASSIFICATION REPORT (EXPERIMENTAL)
+==============================================================================
+DISCLAIMER: Experimental research prototype only. Not a clinical diagnosis.
+
+Input Mode:                   single_cell (Direct Stage 2 CNN — Stage 1 YOLO Bypassed)
+Image Filename:               input.png
+Image Path:                   C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\input.png
+Original Dimensions:          142 x 148 px
+Stage 1 Detector (YOLOv8n):   Bypassed (Single-Cell Mode)
+Stage 2 Classifier (CNN):     C:\Users\Tanvi\Desktop\SmartCell_Integrated\models\malaria_cnn_finetuned_raw_best.keras (Variant: finetuned_raw)
+Stage 2 Hardware Device:      CPU (TensorFlow 2.21.0 native Windows)
+Primary Crop Mode:            raw
+
+------------------------------------------------------------------------------
+1. SINGLE-CELL CLASSIFICATION RESULT
+------------------------------------------------------------------------------
+  Predicted Class (Primary):          Parasitized
+  Prediction Confidence:              99.92% (Threshold: 0.5)
+  Parasitized Probability:            99.92% (0.999173)
+  Uninfected Probability:             0.08% (0.000827)
+  [Audit] Raw Crop Prediction:        Parasitized (P(Par)=99.92%, Conf=99.92%)
+  [Audit] Ellipse-Masked Prediction:  Parasitized (P(Par)=99.90%, Conf=99.90%)
+  Whole-Smear Parasitemia:            N/A (Single-Cell Mode — not applicable)
+
+------------------------------------------------------------------------------
+2. PROCESSING TIMING & OUTPUT FILES
+------------------------------------------------------------------------------
+  Stage 2 (CNN + Reporting) Time:     0.566 s
+  PDF Analysis Report:                C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\ai_malaria\SmartCell_Report_input.pdf
+  Annotated Cell Image:               C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\ai_malaria\annotated_input.jpg
+  Contact Sheet:                      C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\ai_malaria\contact_sheet_input.jpg
+  Predictions CSV:                    C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\ai_malaria\cell_predictions_input.csv
+  Summary JSON:                       C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\ai_malaria\field_summary_input.json
+  Summary TXT:                        C:\Users\Tanvi\Desktop\SmartCell_Integrated\results\integrated_runs\20261128T100858_12815e91\ai_malaria\field_summary_input.txt
+==============================================================================

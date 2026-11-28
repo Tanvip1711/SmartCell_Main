@@ -1,0 +1,319 @@
+{
+  "success": true,
+  "run_id": "20261128T101640_dfcd9a3f",
+  "timestamp": "2026-11-28T10:16:43.288449+00:00",
+  "screeningType": "all",
+  "module": "Acute Lymphoblastic Leukemia (ALL) screening",
+  "filename": "Im004_1.jpg",
+  "original_dimensions": {
+    "width": 1712,
+    "height": 1368
+  },
+  "file_size_bytes": 544011,
+  "message": "The AI flagged 4 of 9 cells as suspected lymphoblasts. Confidence is the highest blast probability among flagged cells (97.46%).",
+  "analysis_type": "ai_screening",
+  "prediction": "lymphoblast",
+  "prediction_label": "Suspected lymphoblasts (ALL) - 4 of 9 cells flagged",
+  "confidence": 97.46,
+  "candidate_count": 9,
+  "polarity": "inverted",
+  "method": "Member 2 computer-vision pipeline: resize, grayscale, Gaussian blur, CLAHE, Otsu segmentation, contour detection and shape filtering.",
+  "candidates": [
+    {
+      "x": 436,
+      "y": 373,
+      "w": 63,
+      "h": 58,
+      "area": 1768.5,
+      "aspect_ratio": 1.0862068965517242,
+      "circularity": 0.25222205259069774,
+      "id": 1,
+      "box_original": [
+        1458,
+        997,
+        211,
+        155
+      ]
+    },
+    {
+      "x": 350,
+      "y": 293,
+      "w": 32,
+      "h": 39,
+      "area": 959.5,
+      "aspect_ratio": 1.21875,
+      "circularity": 0.8910498322653231,
+      "id": 2,
+      "box_original": [
+        1170,
+        783,
+        107,
+        104
+      ]
+    },
+    {
+      "x": 23,
+      "y": 252,
+      "w": 42,
+      "h": 61,
+      "area": 1400.0,
+      "aspect_ratio": 1.4523809523809523,
+      "circularity": 0.28500805465531065,
+      "id": 3,
+      "box_original": [
+        77,
+        673,
+        140,
+        163
+      ]
+    },
+    {
+      "x": 266,
+      "y": 213,
+      "w": 70,
+      "h": 72,
+      "area": 2986.5,
+      "aspect_ratio": 1.0285714285714285,
+      "circularity": 0.5028965717719895,
+      "id": 4,
+      "box_original": [
+        889,
+        569,
+        234,
+        192
+      ]
+    },
+    {
+      "x": 233,
+      "y": 180,
+      "w": 34,
+      "h": 46,
+      "area": 1108.5,
+      "aspect_ratio": 1.3529411764705883,
+      "circularity": 0.833244146396886,
+      "id": 5,
+      "box_original": [
+        779,
+        481,
+        114,
+        123
+      ]
+    },
+    {
+      "x": 472,
+      "y": 164,
+      "w": 40,
+      "h": 81,
+      "area": 2098.5,
+      "aspect_ratio": 2.025,
+      "circularity": 0.5493537713567963,
+      "id": 6,
+      "box_original": [
+        1578,
+        438,
+        134,
+        216
+      ]
+    },
+    {
+      "x": 400,
+      "y": 88,
+      "w": 41,
+      "h": 57,
+      "area": 1406.0,
+      "aspect_ratio": 1.3902439024390243,
+      "circularity": 0.6770797885821446,
+      "id": 7,
+      "box_original": [
+        1338,
+        235,
+        137,
+        152
+      ]
+    },
+    {
+      "x": 199,
+      "y": 61,
+      "w": 32,
+      "h": 40,
+      "area": 924.0,
+      "aspect_ratio": 1.25,
+      "circularity": 0.8719529144637423,
+      "id": 8,
+      "box_original": [
+        665,
+        163,
+        107,
+        107
+      ]
+    },
+    {
+      "x": 248,
+      "y": 0,
+      "w": 47,
+      "h": 54,
+      "area": 1445.5,
+      "aspect_ratio": 1.148936170212766,
+      "circularity": 0.598132668709777,
+      "id": 9,
+      "box_original": [
+        829,
+        0,
+        157,
+        144
+      ]
+    }
+  ],
+  "artifacts": {
+    "annotated": "results/integrated_runs/20261128T101640_dfcd9a3f/annotated.png",
+    "mask": "results/integrated_runs/20261128T101640_dfcd9a3f/segmentation_mask.png",
+    "enhanced": "results/integrated_runs/20261128T101640_dfcd9a3f/contrast_enhanced.png"
+  },
+  "ai_result": {
+    "disease": "all",
+    "input_mode": "field_of_cells",
+    "prediction": "lymphoblast",
+    "prediction_label": "Suspected lymphoblasts (ALL) - 4 of 9 cells flagged",
+    "confidence": 97.46,
+    "statement": "The AI flagged 4 of 9 cells as suspected lymphoblasts. Confidence is the highest blast probability among flagged cells (97.46%).",
+    "probabilities": {},
+    "cells": [
+      {
+        "id": 1,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 76.98,
+        "probability_positive": 0.2302,
+        "box_original": [
+          1426,
+          937,
+          274,
+          274
+        ]
+      },
+      {
+        "id": 2,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 55.3,
+        "probability_positive": 0.553,
+        "box_original": [
+          1154,
+          766,
+          139,
+          139
+        ]
+      },
+      {
+        "id": 3,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 74.36,
+        "probability_positive": 0.2564,
+        "box_original": [
+          42,
+          649,
+          211,
+          211
+        ]
+      },
+      {
+        "id": 4,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 82.76,
+        "probability_positive": 0.8276,
+        "box_original": [
+          854,
+          513,
+          304,
+          304
+        ]
+      },
+      {
+        "id": 5,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 54.11,
+        "probability_positive": 0.5411,
+        "box_original": [
+          757,
+          463,
+          159,
+          159
+        ]
+      },
+      {
+        "id": 6,
+        "label": "Lymphoblast (ALL Leukemia)",
+        "confidence_percent": 97.46,
+        "probability_positive": 0.9746,
+        "box_original": [
+          1432,
+          406,
+          280,
+          280
+        ]
+      },
+      {
+        "id": 7,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 69.57,
+        "probability_positive": 0.3043,
+        "box_original": [
+          1308,
+          213,
+          197,
+          197
+        ]
+      },
+      {
+        "id": 8,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 69.28,
+        "probability_positive": 0.3072,
+        "box_original": [
+          649,
+          147,
+          139,
+          139
+        ]
+      },
+      {
+        "id": 9,
+        "label": "Normal Lymphocyte (Healthy)",
+        "confidence_percent": 76.16,
+        "probability_positive": 0.2384,
+        "box_original": [
+          805,
+          0,
+          204,
+          204
+        ]
+      }
+    ],
+    "cells_analysed": 9,
+    "cells_flagged": 4,
+    "parasitemia_percent": null,
+    "models": {
+      "detector": "Member 2 OpenCV candidate boxes",
+      "classifier": "EfficientNetB0 (models/all_idb_leukemia_best.keras)"
+    },
+    "timing": {
+      "ai_seconds": 3.068,
+      "classifier_ms": 1759.7
+    },
+    "artifacts": {
+      "annotated": "results/integrated_runs/20261128T101640_dfcd9a3f/ai_all/annotated_ai.png"
+    },
+    "disclaimer": "SmartCell ALL screening is an experimental research prototype. It is NOT a clinical diagnostic device. Final haematological diagnosis requires pathologist microscopy and flow cytometry."
+  },
+  "ai_error": null,
+  "processing_time": {
+    "opencv_seconds": 0.08,
+    "ai_seconds": 3.173,
+    "total_seconds": 3.254
+  },
+  "deep_learning_status": "AI screening completed with EfficientNetB0 (models/all_idb_leukemia_best.keras).",
+  "available_models": {
+    "malaria_cnn": "models\\malaria_cnn_finetuned_raw_best.keras",
+    "malaria_yolo": "results\\yolo_malaria_run\\weights\\best.pt",
+    "all_classifier": "models\\all_idb_leukemia_best.keras"
+  },
+  "medical_notice": "SmartCell ALL screening is an experimental research prototype. It is NOT a clinical diagnostic device. Final haematological diagnosis requires pathologist microscopy and flow cytometry. Academic research prototype only. AI screening output is not a diagnosis and must not guide treatment."
+}

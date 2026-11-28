@@ -69,11 +69,9 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("resultMessage").textContent =
       data.message || "";
 
-    document.getElementById("deepLearningStatus").textContent =
-      data.deep_learning_status || "No model status supplied.";
 
-    document.getElementById("methodDescription").textContent =
-      data.method || "";
+
+    
 
 
     // ----------------------------------------------------------
