@@ -1,9 +1,0 @@
-{
-  "image_filename": "input.png",
-  "input_mode": "single_cell",
-  "note": "Stage 1 YOLOv8n detection was bypassed because Single-Cell Mode was explicitly selected.",
-  "excluded_wbc_count": 0,
-  "rejected_or_duplicate_count": 0,
-  "excluded_wbcs": [],
-  "rejected_boxes": []
-}
