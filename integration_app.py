@@ -6,10 +6,6 @@ Academic research prototype only; not a clinical diagnostic device.
 """
 
 from __future__ import annotations
-from cell_image_validator import (
-    validate_cell_image,
-    CellValidatorUnavailable
-)
 import base64
 import io
 import json
@@ -494,40 +490,6 @@ def predict():
         }), 400
 
     
-    # Validate that the uploaded image is a blood-cell microscopy image.
-    try:
-        validation = validate_cell_image(image)
-
-        app.logger.info(
-            "Cell validation: %s | Probability: %.4f | Threshold: %.4f",
-            validation["label"],
-            validation["cell_probability"],
-            validation["threshold"]
-        )
-
-        if not validation["accepted"]:
-            return jsonify({
-                "error": validation["message"],
-                "validation_failed": True,
-                "validation": validation
-            }), 400
-
-    except CellValidatorUnavailable as exc:
-        app.logger.exception("Cell validation model unavailable")
-
-        return jsonify({
-            "error": "Blood-cell image validation is unavailable. Analysis stopped.",
-            "details": str(exc)
-        }), 503
-
-    except Exception as exc:
-        app.logger.exception("Cell validation failed")
-
-        return jsonify({
-            "error": "Could not validate the uploaded image.",
-            "details": str(exc)
-        }), 500
-
     run_id = (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
         + "_"
